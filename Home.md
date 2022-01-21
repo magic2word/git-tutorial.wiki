@@ -1,12 +1,15 @@
-===Welcome to the git-tutorial wiki! ===
+# Welcome to the git-tutorial wiki!
 
-==Title 2 ==
+## Title 2
 
-=Title 3 ==
+### Title 3
 
 * this is git tutorial
 
-** this is git tutorial 3
+* this is git tutorial 3
 
-== 日本語 ==
+1. 日本語
 
+
+***
+ this next
